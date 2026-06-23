@@ -1,0 +1,39 @@
+name: Feedback
+description: Share feedback after trying spec-driven-planning.
+title: "[Feedback]: "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying `spec-driven-planning`. Concrete examples are the most useful.
+  - type: textarea
+    id: context
+    attributes:
+      label: What were you trying to do?
+      description: Briefly describe the project or task shape.
+      placeholder: "Example: a multi-phase API migration with an existing spec."
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked well?
+      placeholder: "Example: active-path context made resume easier."
+    validations:
+      required: false
+  - type: textarea
+    id: friction
+    attributes:
+      label: What felt too strict, unclear, or missing?
+      placeholder: "Example: the Planning Gate was too heavy for a medium-sized task."
+    validations:
+      required: false
+  - type: textarea
+    id: suggested-change
+    attributes:
+      label: Suggested change
+      placeholder: "What would you change in the skill or templates?"
+    validations:
+      required: false

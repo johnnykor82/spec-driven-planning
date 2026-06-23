@@ -110,6 +110,14 @@ Use spec-driven-development to write and approve the project spec. Then use spec
 
 See [`examples/sample-planning-tree`](examples/sample-planning-tree) for a tiny `.planning/` tree that shows the intended file layout and active-path workflow.
 
+## Feedback
+
+Feedback is welcome:
+
+- Open an issue for bugs, compatibility problems, or template suggestions.
+- Join the Codex launch discussion: https://github.com/openai/codex/discussions/29699
+- Join the Agent Skills launch discussion: https://github.com/agentskills/agentskills/discussions/433
+
 ## When To Use
 
 Use this skill for:

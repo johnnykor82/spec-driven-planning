@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussion in openai/codex
+    url: https://github.com/openai/codex/discussions/29699
+    about: Launch thread for Codex users.
+  - name: GitHub Discussion in agentskills/agentskills
+    url: https://github.com/agentskills/agentskills/discussions/433
+    about: Launch thread for Agent Skills users.
