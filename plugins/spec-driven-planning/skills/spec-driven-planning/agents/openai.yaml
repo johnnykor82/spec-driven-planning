@@ -1,0 +1,8 @@
+interface:
+  display_name: "Spec-Driven Planning"
+  short_description: "Long-running agent planning and execution against an approved spec."
+  brand_color: "#2563EB"
+  default_prompt: "Use spec-driven-planning for this long-running project."
+
+policy:
+  allow_implicit_invocation: true

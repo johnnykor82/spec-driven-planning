@@ -1,0 +1,37 @@
+{
+  "name": "spec-driven-planning",
+  "version": "0.1.0",
+  "description": "A spec-first planning protocol for long-running Codex agent projects.",
+  "author": {
+    "name": "johnnykor82",
+    "url": "https://github.com/johnnykor82"
+  },
+  "homepage": "https://github.com/johnnykor82/spec-driven-planning",
+  "repository": "https://github.com/johnnykor82/spec-driven-planning",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "ai-agents",
+    "agentic-workflow",
+    "planning",
+    "spec-driven-development",
+    "requirements",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Spec-Driven Planning",
+    "shortDescription": "Keep long-running Codex work aligned to an approved spec.",
+    "longDescription": "Spec-Driven Planning turns an approved project specification into a resumable roadmap, hierarchical task tree, active-path context, progress log, scope-change protocol, and requirement-level verification.",
+    "developerName": "johnnykor82",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use spec-driven-planning for this project.",
+      "Resume work from the existing .planning directory.",
+      "Create a roadmap from the approved spec."
+    ]
+  }
+}
