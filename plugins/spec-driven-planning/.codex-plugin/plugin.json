@@ -1,6 +1,6 @@
 {
   "name": "spec-driven-planning",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A spec-first planning protocol for long-running Codex agent projects.",
   "author": {
     "name": "johnnykor82",

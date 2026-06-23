@@ -8,7 +8,7 @@ description: |
   compliance. Also use as reference when .planning/ or an existing spec/roadmap/plan is
   present, even for small fixes, reviews, refactors, or quick questions.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "johnnykor82"
   companion_skill: "spec-driven-development"
 ---

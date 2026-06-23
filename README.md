@@ -69,6 +69,8 @@ It also includes:
 │               ├── examples.md
 │               └── templates/
 ├── CHANGELOG.md
+├── docs/
+├── examples/
 ├── LICENSE
 ├── README.md
 └── ROADMAP.md
@@ -104,6 +106,10 @@ If there is no approved spec yet, first ask:
 Use spec-driven-development to write and approve the project spec. Then use spec-driven-planning to build the execution plan.
 ```
 
+## Example
+
+See [`examples/sample-planning-tree`](examples/sample-planning-tree) for a tiny `.planning/` tree that shows the intended file layout and active-path workflow.
+
 ## When To Use
 
 Use this skill for:
@@ -120,7 +126,7 @@ Do not use it for typo fixes, single-file edits, or quick tasks where a session-
 
 ## Version
 
-Current version: `0.1.0`
+Current version: `0.1.1`
 
 Versioning is tracked in:
 
