@@ -2,7 +2,7 @@
 
 Keep an AI coding agent aligned for hours, not prompts.
 
-Spec-Driven Planning is a Codex skill for long-running, multi-phase agent work. It turns an approved project specification into a resumable roadmap, hierarchical task tree, active-path context, progress log, scope-change protocol, and requirement-level verification.
+Spec-Driven Planning is an Agent Skill for long-running, multi-phase agent work, packaged as a Codex plugin for easy installation in Codex. It turns an approved project specification into a resumable roadmap, hierarchical task tree, active-path context, progress log, scope-change protocol, and requirement-level verification.
 
 The goal is simple: let an agent work across complex tasks without losing context, silently expanding scope, or marking work complete before it has been checked against the spec.
 
@@ -92,9 +92,32 @@ You can also use the skill directly from:
 plugins/spec-driven-planning/skills/spec-driven-planning
 ```
 
+## Install In Claude Code Or Other Agent Skills Clients
+
+This repository also contains a plain Agent Skills-compatible skill folder:
+
+```text
+plugins/spec-driven-planning/skills/spec-driven-planning
+```
+
+For Claude Code, copy that folder into your personal skills directory:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R plugins/spec-driven-planning/skills/spec-driven-planning ~/.claude/skills/spec-driven-planning
+```
+
+Or place it in a project-local skills directory:
+
+```text
+.claude/skills/spec-driven-planning/SKILL.md
+```
+
+The Codex marketplace command installs the Codex plugin package. Claude Code and other Agent Skills clients should use the skill folder directly.
+
 ## Quick Start
 
-After installation, start a new Codex thread in your project and ask:
+After installation, start a new agent session in your project and ask:
 
 ```text
 Use spec-driven-planning for this project. There is an approved spec in .planning/spec.md.

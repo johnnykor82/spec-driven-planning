@@ -80,19 +80,30 @@ I am especially interested in feedback from people who use Codex for multi-hour 
 Title:
 
 ```text
-Spec-Driven Planning: an Agent Skill for long-running coding agents
+Spec-Driven Planning: active-path planning for long-running coding agents
 ```
 
 Body:
 
 ```markdown
-I published `spec-driven-planning`, an Agent Skill/Codex plugin for long-running software work:
+I published `spec-driven-planning`, an Agent Skill for long-running software work, packaged as a Codex plugin too:
 
 https://github.com/johnnykor82/spec-driven-planning
 
-It assumes an approved spec, then creates a hierarchical project plan with active-path context, progress logs, scope-change handling, error tracking, and requirement-level verification.
+It assumes an approved spec, then creates a hierarchical `.planning/` tree with active-path context:
 
-It is designed for the failure mode where an agent can code well for a while, but loses the project thread over long tasks. Instead of loading one giant plan, the agent reads only the active path through the plan tree.
+```text
+spec.md -> roadmap.md -> current phase -> current task
+```
+
+The goal is continuity for multi-hour agent sessions: better resume behavior, less scope drift, explicit progress logs, scope-change handling, error tracking, and requirement-level verification before work is marked complete.
+
+It has been field-tested in my own long-running Codex sessions. Formal evals are not published yet; I am adding an eval protocol for comparing runs with and without the skill.
+
+Install options:
+
+- Codex: `codex plugin marketplace add johnnykor82/spec-driven-planning`
+- Claude Code / Agent Skills clients: use the skill folder at `plugins/spec-driven-planning/skills/spec-driven-planning`
 
 Feedback welcome, especially around template shape and compatibility with non-Codex Agent Skills clients.
 ```
